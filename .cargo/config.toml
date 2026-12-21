@@ -1,0 +1,7 @@
+# Beim Bauen mit dem MSVC-Toolchain die C-Laufzeit statisch einbinden,
+# damit die EXE ohne Visual-C++-Redistributable läuft.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.aarch64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
